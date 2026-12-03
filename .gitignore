@@ -1,0 +1,4 @@
+.venv/
+__pycache__/
+*.pyc
+retail_chroma_db/
